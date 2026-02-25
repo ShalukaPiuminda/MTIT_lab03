@@ -1,0 +1,1148 @@
+2026-02-14 11:27:06,228 - main - INFO - === Request Started [ID: 20260214112706127533257282] ===
+2026-02-14 11:27:06,228 - main - INFO - Method: GET
+2026-02-14 11:27:06,228 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:27:06,229 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:27:06,229 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:27:06,231 - main - INFO - Response Status: 200
+2026-02-14 11:27:06,231 - main - INFO - Processing Time: 0.002s
+2026-02-14 11:27:06,231 - main - INFO - === Request Completed [ID: 20260214112706127533257282] ===
+2026-02-14 11:27:06,231 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:27:08,262 - main - INFO - === Request Started [ID: 20260214112708127533257450] ===
+2026-02-14 11:27:08,262 - main - INFO - Method: GET
+2026-02-14 11:27:08,263 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:27:08,263 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:27:08,263 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:27:08,277 - main - INFO - Response Status: 200
+2026-02-14 11:27:08,277 - main - INFO - Processing Time: 0.016s
+2026-02-14 11:27:08,277 - main - INFO - === Request Completed [ID: 20260214112708127533257450] ===
+2026-02-14 11:27:08,277 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:28:37,448 - main - INFO - === Request Started [ID: 20260214112837127533257132] ===
+2026-02-14 11:28:37,448 - main - INFO - Method: GET
+2026-02-14 11:28:37,448 - main - INFO - URL: http://localhost:8000/gateway/health
+2026-02-14 11:28:37,448 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:28:37,448 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'curl/8.16.0', 'accept': '*/*'}
+2026-02-14 11:28:38,023 - httpx - INFO - HTTP Request: GET http://localhost:8001/ "HTTP/1.1 200 OK"
+2026-02-14 11:28:38,285 - httpx - INFO - HTTP Request: GET http://localhost:8002/ "HTTP/1.1 200 OK"
+2026-02-14 11:28:38,285 - main - INFO - Response Status: 200
+2026-02-14 11:28:38,285 - main - INFO - Processing Time: 0.837s
+2026-02-14 11:28:38,285 - main - INFO - === Request Completed [ID: 20260214112837127533257132] ===
+2026-02-14 11:28:38,285 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:31:31,322 - main - INFO - === Request Started [ID: 20260214113131127533281408] ===
+2026-02-14 11:31:31,322 - main - INFO - Method: GET
+2026-02-14 11:31:31,322 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:31:31,322 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:31:31,322 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:31:31,322 - main - INFO - Response Status: 200
+2026-02-14 11:31:31,322 - main - INFO - Processing Time: 0.000s
+2026-02-14 11:31:31,322 - main - INFO - === Request Completed [ID: 20260214113131127533281408] ===
+2026-02-14 11:31:31,322 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:31:31,518 - main - INFO - === Request Started [ID: 20260214113131127533257210] ===
+2026-02-14 11:31:31,519 - main - INFO - Method: GET
+2026-02-14 11:31:31,519 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:31:31,520 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:31:31,520 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:31:31,523 - main - INFO - Response Status: 200
+2026-02-14 11:31:31,523 - main - INFO - Processing Time: 0.005s
+2026-02-14 11:31:31,524 - main - INFO - === Request Completed [ID: 20260214113131127533257210] ===
+2026-02-14 11:31:31,524 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:31:44,621 - main - INFO - === Request Started [ID: 20260214113144127533613865] ===
+2026-02-14 11:31:44,621 - main - INFO - Method: POST
+2026-02-14 11:31:44,621 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-14 11:31:44,621 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:31:44,621 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:31:44,621 - main - INFO - Request Body: Unable to parse JSON
+2026-02-14 11:31:44,621 - main - INFO - Response Status: 200
+2026-02-14 11:31:44,627 - main - INFO - Processing Time: 0.000s
+2026-02-14 11:31:44,627 - main - INFO - === Request Completed [ID: 20260214113144127533613865] ===
+2026-02-14 11:31:44,627 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:33:03,941 - main - INFO - === Request Started [ID: 20260214113303127533613721] ===
+2026-02-14 11:33:03,941 - main - INFO - Method: GET
+2026-02-14 11:33:03,941 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:33:03,942 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:33:03,942 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:33:03,944 - main - INFO - Response Status: 200
+2026-02-14 11:33:03,944 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:33:03,944 - main - INFO - === Request Completed [ID: 20260214113303127533613721] ===
+2026-02-14 11:33:03,945 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:33:04,032 - main - INFO - === Request Started [ID: 20260214113304127533613790] ===
+2026-02-14 11:33:04,032 - main - INFO - Method: GET
+2026-02-14 11:33:04,032 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:33:04,033 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:33:04,033 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:33:04,033 - main - INFO - Response Status: 200
+2026-02-14 11:33:04,033 - main - INFO - Processing Time: 0.001s
+2026-02-14 11:33:04,035 - main - INFO - === Request Completed [ID: 20260214113304127533613790] ===
+2026-02-14 11:33:04,035 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:33:33,627 - main - INFO - === Request Started [ID: 20260214113333127533257234] ===
+2026-02-14 11:33:33,629 - main - INFO - Method: POST
+2026-02-14 11:33:33,629 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-14 11:33:33,629 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:33:33,630 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:33:33,630 - main - INFO - Request Body: Unable to parse JSON
+2026-02-14 11:33:33,631 - main - INFO - Response Status: 200
+2026-02-14 11:33:33,631 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:33:33,632 - main - INFO - === Request Completed [ID: 20260214113333127533257234] ===
+2026-02-14 11:33:33,632 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:33:34,624 - main - INFO - === Request Started [ID: 20260214113334127533613541] ===
+2026-02-14 11:33:34,625 - main - INFO - Method: POST
+2026-02-14 11:33:34,625 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-14 11:33:34,625 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:33:34,625 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:33:34,625 - main - INFO - Request Body: Unable to parse JSON
+2026-02-14 11:33:34,627 - main - INFO - Response Status: 200
+2026-02-14 11:33:34,627 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:33:34,627 - main - INFO - === Request Completed [ID: 20260214113334127533613541] ===
+2026-02-14 11:33:34,627 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:25,563 - main - INFO - === Request Started [ID: 20260214113625127533621460] ===
+2026-02-14 11:36:25,565 - main - INFO - Method: GET
+2026-02-14 11:36:25,565 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:36:25,565 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:25,565 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:25,565 - main - INFO - Response Status: 200
+2026-02-14 11:36:25,565 - main - INFO - Processing Time: 0.002s
+2026-02-14 11:36:25,566 - main - INFO - === Request Completed [ID: 20260214113625127533621460] ===
+2026-02-14 11:36:25,566 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:25,688 - main - INFO - === Request Started [ID: 20260214113625127533621580] ===
+2026-02-14 11:36:25,688 - main - INFO - Method: GET
+2026-02-14 11:36:25,690 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:36:25,690 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:25,690 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:25,691 - main - INFO - Response Status: 200
+2026-02-14 11:36:25,691 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:36:25,691 - main - INFO - === Request Completed [ID: 20260214113625127533621580] ===
+2026-02-14 11:36:25,691 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,180 - main - INFO - === Request Started [ID: 20260214113642127533621697] ===
+2026-02-14 11:36:42,181 - main - INFO - Method: GET
+2026-02-14 11:36:42,181 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:36:42,183 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,183 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,185 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,185 - main - INFO - Processing Time: 0.005s
+2026-02-14 11:36:42,186 - main - INFO - === Request Completed [ID: 20260214113642127533621697] ===
+2026-02-14 11:36:42,186 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,253 - main - INFO - === Request Started [ID: 20260214113642127533621718] ===
+2026-02-14 11:36:42,254 - main - INFO - Method: GET
+2026-02-14 11:36:42,255 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:36:42,255 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,256 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,256 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,258 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:36:42,258 - main - INFO - === Request Completed [ID: 20260214113642127533621718] ===
+2026-02-14 11:36:42,258 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,337 - main - INFO - === Request Started [ID: 20260214113642127533621874] ===
+2026-02-14 11:36:42,337 - main - INFO - Method: GET
+2026-02-14 11:36:42,337 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:36:42,339 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,339 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,340 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,341 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:36:42,341 - main - INFO - === Request Completed [ID: 20260214113642127533621874] ===
+2026-02-14 11:36:42,341 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,415 - main - INFO - === Request Started [ID: 20260214113642127533621907] ===
+2026-02-14 11:36:42,416 - main - INFO - Method: GET
+2026-02-14 11:36:42,416 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:36:42,416 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,418 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,419 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,419 - main - INFO - Processing Time: 0.004s
+2026-02-14 11:36:42,419 - main - INFO - === Request Completed [ID: 20260214113642127533621907] ===
+2026-02-14 11:36:42,419 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,516 - main - INFO - === Request Started [ID: 20260214113642127533622060] ===
+2026-02-14 11:36:42,516 - main - INFO - Method: GET
+2026-02-14 11:36:42,516 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:36:42,518 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,518 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,518 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,518 - main - INFO - Processing Time: 0.001s
+2026-02-14 11:36:42,519 - main - INFO - === Request Completed [ID: 20260214113642127533622060] ===
+2026-02-14 11:36:42,519 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,576 - main - INFO - === Request Started [ID: 20260214113642127533621901] ===
+2026-02-14 11:36:42,576 - main - INFO - Method: GET
+2026-02-14 11:36:42,576 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:36:42,576 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,576 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,577 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,577 - main - INFO - Processing Time: 0.002s
+2026-02-14 11:36:42,578 - main - INFO - === Request Completed [ID: 20260214113642127533621901] ===
+2026-02-14 11:36:42,578 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,737 - main - INFO - === Request Started [ID: 20260214113642127533621715] ===
+2026-02-14 11:36:42,737 - main - INFO - Method: GET
+2026-02-14 11:36:42,737 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:36:42,738 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,738 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,739 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,740 - main - INFO - Processing Time: 0.002s
+2026-02-14 11:36:42,740 - main - INFO - === Request Completed [ID: 20260214113642127533621715] ===
+2026-02-14 11:36:42,740 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:36:42,781 - main - INFO - === Request Started [ID: 20260214113642127533624484] ===
+2026-02-14 11:36:42,781 - main - INFO - Method: GET
+2026-02-14 11:36:42,782 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:36:42,782 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:36:42,782 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:36:42,783 - main - INFO - Response Status: 200
+2026-02-14 11:36:42,783 - main - INFO - Processing Time: 0.002s
+2026-02-14 11:36:42,784 - main - INFO - === Request Completed [ID: 20260214113642127533624484] ===
+2026-02-14 11:36:42,785 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:37:02,131 - main - INFO - === Request Started [ID: 20260214113702127533621715] ===
+2026-02-14 11:37:02,131 - main - INFO - Method: GET
+2026-02-14 11:37:02,131 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:37:02,131 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:37:02,131 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:37:02,132 - main - INFO - Response Status: 200
+2026-02-14 11:37:02,132 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:37:02,132 - main - INFO - === Request Completed [ID: 20260214113702127533621715] ===
+2026-02-14 11:37:02,133 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:37:02,176 - main - INFO - === Request Started [ID: 20260214113702127533622108] ===
+2026-02-14 11:37:02,176 - main - INFO - Method: GET
+2026-02-14 11:37:02,176 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:37:02,176 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:37:02,176 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:37:02,177 - main - INFO - Response Status: 200
+2026-02-14 11:37:02,178 - main - INFO - Processing Time: 0.001s
+2026-02-14 11:37:02,178 - main - INFO - === Request Completed [ID: 20260214113702127533622108] ===
+2026-02-14 11:37:02,178 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:37:36,619 - main - INFO - === Request Started [ID: 20260214113736141740892603] ===
+2026-02-14 11:37:36,621 - main - INFO - Method: GET
+2026-02-14 11:37:36,621 - main - INFO - URL: http://127.0.0.1:8000/
+2026-02-14 11:37:36,621 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:37:36,622 - main - INFO - Headers: {'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:37:36,625 - main - INFO - Response Status: 200
+2026-02-14 11:37:36,625 - main - INFO - Processing Time: 0.005s
+2026-02-14 11:37:36,626 - main - INFO - === Request Completed [ID: 20260214113736141740892603] ===
+2026-02-14 11:37:36,626 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:37:36,715 - main - INFO - === Request Started [ID: 20260214113736141740892756] ===
+2026-02-14 11:37:36,715 - main - INFO - Method: GET
+2026-02-14 11:37:36,715 - main - INFO - URL: http://127.0.0.1:8000/favicon.ico
+2026-02-14 11:37:36,715 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:37:36,715 - main - INFO - Headers: {'host': '127.0.0.1:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'no-cors', 'sec-fetch-dest': 'image', 'referer': 'http://127.0.0.1:8000/', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8'}
+2026-02-14 11:37:36,719 - main - INFO - Response Status: 404
+2026-02-14 11:37:36,719 - main - INFO - Processing Time: 0.004s
+2026-02-14 11:37:36,721 - main - INFO - === Request Completed [ID: 20260214113736141740892756] ===
+2026-02-14 11:37:36,721 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:38:05,954 - main - INFO - === Request Started [ID: 20260214113805141740917843] ===
+2026-02-14 11:38:05,954 - main - INFO - Method: GET
+2026-02-14 11:38:05,954 - main - INFO - URL: http://localhost:8000/docs
+2026-02-14 11:38:05,954 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:38:05,954 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:38:05,954 - main - INFO - Response Status: 200
+2026-02-14 11:38:05,954 - main - INFO - Processing Time: 0.000s
+2026-02-14 11:38:05,961 - main - INFO - === Request Completed [ID: 20260214113805141740917843] ===
+2026-02-14 11:38:05,961 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:38:06,009 - main - INFO - === Request Started [ID: 20260214113806141740918005] ===
+2026-02-14 11:38:06,010 - main - INFO - Method: GET
+2026-02-14 11:38:06,010 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-14 11:38:06,010 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:38:06,010 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:38:06,023 - main - INFO - Response Status: 200
+2026-02-14 11:38:06,023 - main - INFO - Processing Time: 0.015s
+2026-02-14 11:38:06,023 - main - INFO - === Request Completed [ID: 20260214113806141740918005] ===
+2026-02-14 11:38:06,023 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:44:06,581 - main - INFO - === Request Started [ID: 20260214114406141740918137] ===
+2026-02-14 11:44:06,581 - main - INFO - Method: POST
+2026-02-14 11:44:06,581 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-14 11:44:06,581 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:44:06,581 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:44:06,596 - main - INFO - Request Body: Unable to parse JSON
+2026-02-14 11:44:06,597 - main - INFO - Response Status: 200
+2026-02-14 11:44:06,597 - main - INFO - Processing Time: 0.017s
+2026-02-14 11:44:06,597 - main - INFO - === Request Completed [ID: 20260214114406141740918137] ===
+2026-02-14 11:44:06,597 - main - INFO - ------------------------------------------------------------
+2026-02-14 11:52:59,567 - main - INFO - === Request Started [ID: 20260214115259141740918764] ===
+2026-02-14 11:52:59,568 - main - INFO - Method: POST
+2026-02-14 11:52:59,568 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-14 11:52:59,568 - main - INFO - Client: 127.0.0.1
+2026-02-14 11:52:59,569 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8,ta;q=0.7', 'cookie': 'Idea-e840e558=0a57a3df-35bb-4bb7-a473-9735269ee990'}
+2026-02-14 11:52:59,569 - main - INFO - Request Body: Unable to parse JSON
+2026-02-14 11:52:59,570 - main - INFO - Response Status: 200
+2026-02-14 11:52:59,571 - main - INFO - Processing Time: 0.003s
+2026-02-14 11:52:59,571 - main - INFO - === Request Completed [ID: 20260214115259141740918764] ===
+2026-02-14 11:52:59,571 - main - INFO - ------------------------------------------------------------
+2026-02-25 07:48:21,932 - main - INFO - === Request Started [ID: 20260225074821116884762629] ===
+2026-02-25 07:48:21,933 - main - INFO - Method: GET
+2026-02-25 07:48:21,934 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 07:48:21,934 - main - INFO - Client: 127.0.0.1
+2026-02-25 07:48:21,934 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTIycmVmZXJyZXIlMjIlM0ElMjJodHRwJTNBJTJGJTJGbG9jYWxob3N0JTNBMzAwMCUyRiUyMiUyQyUyMnJlZmVycmluZ19kb21haW4lMjIlM0ElMjJsb2NhbGhvc3QlM0EzMDAwJTIyJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxNjY3NDA2MTI1JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc3MTY2NzQwNjE0OCU3RA=='}
+2026-02-25 07:48:21,936 - main - INFO - Response Status: 200
+2026-02-25 07:48:21,936 - main - INFO - Processing Time: 0.004s
+2026-02-25 07:48:21,936 - main - INFO - === Request Completed [ID: 20260225074821116884762629] ===
+2026-02-25 07:48:21,937 - main - INFO - ------------------------------------------------------------
+2026-02-25 07:48:25,872 - main - INFO - === Request Started [ID: 20260225074825116884755037] ===
+2026-02-25 07:48:25,872 - main - INFO - Method: GET
+2026-02-25 07:48:25,872 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 07:48:25,872 - main - INFO - Client: 127.0.0.1
+2026-02-25 07:48:25,873 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTIycmVmZXJyZXIlMjIlM0ElMjJodHRwJTNBJTJGJTJGbG9jYWxob3N0JTNBMzAwMCUyRiUyMiUyQyUyMnJlZmVycmluZ19kb21haW4lMjIlM0ElMjJsb2NhbGhvc3QlM0EzMDAwJTIyJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxNjY3NDA2MTI1JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc3MTY2NzQwNjE0OCU3RA=='}
+2026-02-25 07:48:25,882 - main - INFO - Response Status: 200
+2026-02-25 07:48:25,882 - main - INFO - Processing Time: 0.010s
+2026-02-25 07:48:25,882 - main - INFO - === Request Completed [ID: 20260225074825116884755037] ===
+2026-02-25 07:48:25,882 - main - INFO - ------------------------------------------------------------
+2026-02-25 07:48:26,346 - main - INFO - === Request Started [ID: 20260225074826116884755137] ===
+2026-02-25 07:48:26,347 - main - INFO - Method: GET
+2026-02-25 07:48:26,347 - main - INFO - URL: http://localhost:8000/gateway/health
+2026-02-25 07:48:26,347 - main - INFO - Client: 127.0.0.1
+2026-02-25 07:48:26,348 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTIycmVmZXJyZXIlMjIlM0ElMjJodHRwJTNBJTJGJTJGbG9jYWxob3N0JTNBMzAwMCUyRiUyMiUyQyUyMnJlZmVycmluZ19kb21haW4lMjIlM0ElMjJsb2NhbGhvc3QlM0EzMDAwJTIyJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxNjY3NDA2MTI1JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc3MTY2NzQwNjE0OCU3RA=='}
+2026-02-25 07:48:27,413 - httpx - INFO - HTTP Request: GET http://localhost:8001/ "HTTP/1.1 200 OK"
+2026-02-25 07:48:29,424 - main - INFO - Response Status: 200
+2026-02-25 07:48:29,424 - main - INFO - Processing Time: 3.077s
+2026-02-25 07:48:29,424 - main - INFO - === Request Completed [ID: 20260225074826116884755137] ===
+2026-02-25 07:48:29,425 - main - INFO - ------------------------------------------------------------
+2026-02-25 07:48:30,152 - main - INFO - === Request Started [ID: 20260225074830116884869391] ===
+2026-02-25 07:48:30,152 - main - INFO - Method: GET
+2026-02-25 07:48:30,153 - main - INFO - URL: http://localhost:8000/favicon.ico
+2026-02-25 07:48:30,153 - main - INFO - Client: 127.0.0.1
+2026-02-25 07:48:30,153 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'no-cors', 'sec-fetch-dest': 'image', 'referer': 'http://localhost:8000/gateway/health', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg1OTA2NDQ5JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc3MTk4NTkwNjkzMSU3RA=='}
+2026-02-25 07:48:30,154 - main - INFO - Response Status: 404
+2026-02-25 07:48:30,154 - main - INFO - Processing Time: 0.002s
+2026-02-25 07:48:30,154 - main - INFO - === Request Completed [ID: 20260225074830116884869391] ===
+2026-02-25 07:48:30,154 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:02:03,914 - main - INFO - === Request Started [ID: 20260225080203188875275269] ===
+2026-02-25 08:02:03,914 - main - INFO - Method: GET
+2026-02-25 08:02:03,914 - main - INFO - URL: http://localhost:8000/
+2026-02-25 08:02:03,915 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:02:03,915 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'curl/8.16.0', 'accept': '*/*'}
+2026-02-25 08:02:03,920 - main - INFO - Response Status: 200
+2026-02-25 08:02:03,920 - main - INFO - Processing Time: 0.007s
+2026-02-25 08:02:03,921 - main - INFO - === Request Completed [ID: 20260225080203188875275269] ===
+2026-02-25 08:02:03,921 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:13:53,722 - main - INFO - === Request Started [ID: 20260225081353188875268681] ===
+2026-02-25 08:13:53,722 - main - INFO - Method: GET
+2026-02-25 08:13:53,723 - main - INFO - URL: http://localhost:8000/
+2026-02-25 08:13:53,723 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:13:53,723 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:13:53,724 - main - INFO - Response Status: 200
+2026-02-25 08:13:53,724 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:13:53,725 - main - INFO - === Request Completed [ID: 20260225081353188875268681] ===
+2026-02-25 08:13:53,725 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:07,976 - main - INFO - === Request Started [ID: 20260225081407188875268941] ===
+2026-02-25 08:14:07,976 - main - INFO - Method: GET
+2026-02-25 08:14:07,977 - main - INFO - URL: http://localhost:8000/
+2026-02-25 08:14:07,977 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:07,978 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:14:07,980 - main - INFO - Response Status: 200
+2026-02-25 08:14:07,981 - main - INFO - Processing Time: 0.004s
+2026-02-25 08:14:07,981 - main - INFO - === Request Completed [ID: 20260225081407188875268941] ===
+2026-02-25 08:14:07,982 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:10,028 - main - INFO - === Request Started [ID: 20260225081410188875270795] ===
+2026-02-25 08:14:10,029 - main - INFO - Method: GET
+2026-02-25 08:14:10,030 - main - INFO - URL: http://localhost:8000/gateway/health
+2026-02-25 08:14:10,030 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:10,031 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:14:10,609 - httpx - INFO - HTTP Request: GET http://localhost:8001/ "HTTP/1.1 200 OK"
+2026-02-25 08:14:10,874 - httpx - INFO - HTTP Request: GET http://localhost:8002/ "HTTP/1.1 200 OK"
+2026-02-25 08:14:10,877 - main - INFO - Response Status: 200
+2026-02-25 08:14:10,877 - main - INFO - Processing Time: 0.849s
+2026-02-25 08:14:10,877 - main - INFO - === Request Completed [ID: 20260225081410188875270795] ===
+2026-02-25 08:14:10,878 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:12,903 - main - INFO - === Request Started [ID: 20260225081412188875270852] ===
+2026-02-25 08:14:12,903 - main - INFO - Method: GET
+2026-02-25 08:14:12,903 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 08:14:12,904 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:12,904 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:14:12,908 - main - ERROR - Error occurred: 1 validation error:
+  {'type': 'missing', 'loc': ('body',), 'msg': 'Field required', 'input': None}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 446, in get_all_students
+    GET /gateway/students
+2026-02-25 08:14:12,908 - main - ERROR - Request: GET http://localhost:8000/gateway/students
+2026-02-25 08:14:12,908 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:14:12,908 - main - INFO - Response Status: 422
+2026-02-25 08:14:12,909 - main - INFO - Processing Time: 0.006s
+2026-02-25 08:14:12,909 - main - INFO - === Request Completed [ID: 20260225081412188875270852] ===
+2026-02-25 08:14:12,909 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:14,936 - main - INFO - === Request Started [ID: 20260225081414188875596967] ===
+2026-02-25 08:14:14,937 - main - INFO - Method: GET
+2026-02-25 08:14:14,937 - main - INFO - URL: http://localhost:8000/gateway/students/1
+2026-02-25 08:14:14,938 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:14,938 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:14:14,941 - main - ERROR - Error occurred: 1 validation error:
+  {'type': 'missing', 'loc': ('body',), 'msg': 'Field required', 'input': None}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 451, in get_student
+    GET /gateway/students/{student_id}
+2026-02-25 08:14:14,941 - main - ERROR - Request: GET http://localhost:8000/gateway/students/1
+2026-02-25 08:14:14,942 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:14:14,942 - main - INFO - Response Status: 422
+2026-02-25 08:14:14,943 - main - INFO - Processing Time: 0.007s
+2026-02-25 08:14:14,943 - main - INFO - === Request Completed [ID: 20260225081414188875596967] ===
+2026-02-25 08:14:14,944 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:16,989 - main - INFO - === Request Started [ID: 20260225081416188875302573] ===
+2026-02-25 08:14:16,990 - main - INFO - Method: POST
+2026-02-25 08:14:16,991 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 08:14:16,991 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:16,992 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive', 'content-length': '85', 'content-type': 'application/json'}
+2026-02-25 08:14:16,992 - main - INFO - Request Body: {"name": "Test Student", "age": 25, "email": "test@example.com", "course": "Testing"}
+2026-02-25 08:14:16,996 - main - ERROR - Error occurred: 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'scheme'), 'msg': 'Field required', 'input': {'name': 'Test Student', 'age': 25, 'email': 'test@example.com', 'course': 'Testing'}}
+  {'type': 'missing', 'loc': ('body', 'credentials'), 'msg': 'Field required', 'input': {'name': 'Test Student', 'age': 25, 'email': 'test@example.com', 'course': 'Testing'}}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 456, in create_student
+    POST /gateway/students
+2026-02-25 08:14:16,996 - main - ERROR - Request: POST http://localhost:8000/gateway/students
+2026-02-25 08:14:16,997 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:14:16,997 - main - INFO - Response Status: 422
+2026-02-25 08:14:16,998 - main - INFO - Processing Time: 0.008s
+2026-02-25 08:14:16,998 - main - INFO - === Request Completed [ID: 20260225081416188875302573] ===
+2026-02-25 08:14:16,998 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:20,069 - main - INFO - === Request Started [ID: 20260225081420188875302760] ===
+2026-02-25 08:14:20,070 - main - INFO - Method: GET
+2026-02-25 08:14:20,070 - main - INFO - URL: http://localhost:8000/gateway/courses
+2026-02-25 08:14:20,070 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:20,070 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:14:20,071 - main - ERROR - Error occurred: 1 validation error:
+  {'type': 'missing', 'loc': ('body',), 'msg': 'Field required', 'input': None}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 474, in get_all_courses
+    GET /gateway/courses
+2026-02-25 08:14:20,071 - main - ERROR - Request: GET http://localhost:8000/gateway/courses
+2026-02-25 08:14:20,072 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:14:20,072 - main - INFO - Response Status: 422
+2026-02-25 08:14:20,072 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:14:20,072 - main - INFO - === Request Completed [ID: 20260225081420188875302760] ===
+2026-02-25 08:14:20,072 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:22,103 - main - INFO - === Request Started [ID: 20260225081422188875595349] ===
+2026-02-25 08:14:22,104 - main - INFO - Method: POST
+2026-02-25 08:14:22,104 - main - INFO - URL: http://localhost:8000/gateway/courses
+2026-02-25 08:14:22,104 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:22,105 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive', 'content-length': '89', 'content-type': 'application/json'}
+2026-02-25 08:14:22,105 - main - INFO - Request Body: {"name": "Python Programming", "code": "PY401", "credits": 4, "instructor": "Dr. Python"}
+2026-02-25 08:14:22,106 - main - ERROR - Error occurred: 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'scheme'), 'msg': 'Field required', 'input': {'name': 'Python Programming', 'code': 'PY401', 'credits': 4, 'instructor': 'Dr. Python'}}
+  {'type': 'missing', 'loc': ('body', 'credentials'), 'msg': 'Field required', 'input': {'name': 'Python Programming', 'code': 'PY401', 'credits': 4, 'instructor': 'Dr. Python'}}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 485, in create_course
+    POST /gateway/courses
+2026-02-25 08:14:22,106 - main - ERROR - Request: POST http://localhost:8000/gateway/courses
+2026-02-25 08:14:22,106 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:14:22,107 - main - INFO - Response Status: 422
+2026-02-25 08:14:22,107 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:14:22,107 - main - INFO - === Request Completed [ID: 20260225081422188875595349] ===
+2026-02-25 08:14:22,107 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:24,156 - main - INFO - === Request Started [ID: 20260225081424188875595653] ===
+2026-02-25 08:14:24,157 - main - INFO - Method: GET
+2026-02-25 08:14:24,157 - main - INFO - URL: http://localhost:8000/gateway/invalid
+2026-02-25 08:14:24,157 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:24,157 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:14:24,158 - main - INFO - Response Status: 404
+2026-02-25 08:14:24,158 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:14:24,158 - main - INFO - === Request Completed [ID: 20260225081424188875595653] ===
+2026-02-25 08:14:24,159 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:26,208 - main - INFO - === Request Started [ID: 20260225081426188875603114] ===
+2026-02-25 08:14:26,208 - main - INFO - Method: GET
+2026-02-25 08:14:26,209 - main - INFO - URL: http://localhost:8000/gateway/students/abc
+2026-02-25 08:14:26,209 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:26,209 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive'}
+2026-02-25 08:14:26,212 - main - ERROR - Error occurred: 2 validation errors:
+  {'type': 'missing', 'loc': ('body',), 'msg': 'Field required', 'input': None}
+  {'type': 'int_parsing', 'loc': ('path', 'student_id'), 'msg': 'Input should be a valid integer, unable to parse string as an integer', 'input': 'abc'}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 451, in get_student
+    GET /gateway/students/{student_id}
+2026-02-25 08:14:26,212 - main - ERROR - Request: GET http://localhost:8000/gateway/students/abc
+2026-02-25 08:14:26,213 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:14:26,213 - main - INFO - Response Status: 422
+2026-02-25 08:14:26,213 - main - INFO - Processing Time: 0.005s
+2026-02-25 08:14:26,213 - main - INFO - === Request Completed [ID: 20260225081426188875603114] ===
+2026-02-25 08:14:26,213 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:14:28,272 - main - INFO - === Request Started [ID: 20260225081428188875587135] ===
+2026-02-25 08:14:28,272 - main - INFO - Method: POST
+2026-02-25 08:14:28,273 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 08:14:28,274 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:14:28,274 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'python-requests/2.32.5', 'accept-encoding': 'gzip, deflate', 'accept': '*/*', 'connection': 'keep-alive', 'content-length': '77', 'content-type': 'application/json'}
+2026-02-25 08:14:28,275 - main - INFO - Request Body: {"name": "Test", "age": "invalid", "email": "not-an-email", "course": "Test"}
+2026-02-25 08:14:28,277 - main - ERROR - Error occurred: 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'scheme'), 'msg': 'Field required', 'input': {'name': 'Test', 'age': 'invalid', 'email': 'not-an-email', 'course': 'Test'}}
+  {'type': 'missing', 'loc': ('body', 'credentials'), 'msg': 'Field required', 'input': {'name': 'Test', 'age': 'invalid', 'email': 'not-an-email', 'course': 'Test'}}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 456, in create_student
+    POST /gateway/students
+2026-02-25 08:14:28,277 - main - ERROR - Request: POST http://localhost:8000/gateway/students
+2026-02-25 08:14:28,278 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:14:28,279 - main - INFO - Response Status: 422
+2026-02-25 08:14:28,279 - main - INFO - Processing Time: 0.007s
+2026-02-25 08:14:28,280 - main - INFO - === Request Completed [ID: 20260225081428188875587135] ===
+2026-02-25 08:14:28,280 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:18:01,364 - main - INFO - === Request Started [ID: 20260225081801188875586297] ===
+2026-02-25 08:18:01,364 - main - INFO - Method: POST
+2026-02-25 08:18:01,365 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 08:18:01,365 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:18:01,365 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'curl/8.16.0', 'accept': '*/*'}
+2026-02-25 08:18:01,365 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:18:01,366 - main - INFO - Response Status: 200
+2026-02-25 08:18:01,366 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:18:01,366 - main - INFO - === Request Completed [ID: 20260225081801188875586297] ===
+2026-02-25 08:18:01,366 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:20:53,007 - main - INFO - === Request Started [ID: 20260225082053188875586143] ===
+2026-02-25 08:20:53,008 - main - INFO - Method: GET
+2026-02-25 08:20:53,009 - main - INFO - URL: http://localhost:8000/doc
+2026-02-25 08:20:53,009 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:20:53,010 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg1OTA2NDQ5JTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc3MTk4NTkwNjkzMSU3RA=='}
+2026-02-25 08:20:53,011 - main - INFO - Response Status: 404
+2026-02-25 08:20:53,011 - main - INFO - Processing Time: 0.004s
+2026-02-25 08:20:53,011 - main - INFO - === Request Completed [ID: 20260225082053188875586143] ===
+2026-02-25 08:20:53,012 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:20:58,249 - main - INFO - === Request Started [ID: 20260225082058188875564908] ===
+2026-02-25 08:20:58,249 - main - INFO - Method: GET
+2026-02-25 08:20:58,249 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:20:58,250 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:20:58,250 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'cross-site', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:20:58,251 - main - INFO - Response Status: 200
+2026-02-25 08:20:58,251 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:20:58,251 - main - INFO - === Request Completed [ID: 20260225082058188875564908] ===
+2026-02-25 08:20:58,251 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:20:58,338 - main - INFO - === Request Started [ID: 20260225082058188875576673] ===
+2026-02-25 08:20:58,338 - main - INFO - Method: GET
+2026-02-25 08:20:58,339 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:20:58,339 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:20:58,339 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:20:58,357 - main - INFO - Response Status: 200
+2026-02-25 08:20:58,357 - main - INFO - Processing Time: 0.019s
+2026-02-25 08:20:58,357 - main - INFO - === Request Completed [ID: 20260225082058188875576673] ===
+2026-02-25 08:20:58,357 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:21:33,360 - main - INFO - === Request Started [ID: 20260225082133188875576505] ===
+2026-02-25 08:21:33,360 - main - INFO - Method: POST
+2026-02-25 08:21:33,361 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 08:21:33,361 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:21:33,361 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:21:33,361 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:21:33,363 - main - INFO - Response Status: 200
+2026-02-25 08:21:33,371 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:21:33,371 - main - INFO - === Request Completed [ID: 20260225082133188875576505] ===
+2026-02-25 08:21:33,372 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:37:13,437 - main - INFO - === Request Started [ID: 20260225083713188875576625] ===
+2026-02-25 08:37:13,438 - main - INFO - Method: GET
+2026-02-25 08:37:13,438 - main - INFO - URL: http://localhost:8000/doc
+2026-02-25 08:37:13,439 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:37:13,439 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:37:13,441 - main - INFO - Response Status: 404
+2026-02-25 08:37:13,442 - main - INFO - Processing Time: 0.005s
+2026-02-25 08:37:13,442 - main - INFO - === Request Completed [ID: 20260225083713188875576625] ===
+2026-02-25 08:37:13,442 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:37:29,942 - main - INFO - === Request Started [ID: 20260225083729188875576529] ===
+2026-02-25 08:37:29,942 - main - INFO - Method: GET
+2026-02-25 08:37:29,942 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:37:29,942 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:37:29,943 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'none', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:37:29,943 - main - INFO - Response Status: 200
+2026-02-25 08:37:29,944 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:37:29,944 - main - INFO - === Request Completed [ID: 20260225083729188875576529] ===
+2026-02-25 08:37:29,944 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:37:30,017 - main - INFO - === Request Started [ID: 20260225083730188875576553] ===
+2026-02-25 08:37:30,018 - main - INFO - Method: GET
+2026-02-25 08:37:30,018 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:37:30,018 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:37:30,018 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:37:30,019 - main - INFO - Response Status: 200
+2026-02-25 08:37:30,019 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:37:30,020 - main - INFO - === Request Completed [ID: 20260225083730188875576553] ===
+2026-02-25 08:37:30,020 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:38:20,777 - main - INFO - === Request Started [ID: 20260225083820188875576361] ===
+2026-02-25 08:38:20,778 - main - INFO - Method: POST
+2026-02-25 08:38:20,779 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 08:38:20,780 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:38:20,780 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:38:20,781 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:38:20,783 - main - INFO - Response Status: 200
+2026-02-25 08:38:20,784 - main - INFO - Processing Time: 0.006s
+2026-02-25 08:38:20,785 - main - INFO - === Request Completed [ID: 20260225083820188875576361] ===
+2026-02-25 08:38:20,785 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:44:10,465 - main - INFO - === Request Started [ID: 20260225084410130190032922] ===
+2026-02-25 08:44:10,465 - main - INFO - Method: GET
+2026-02-25 08:44:10,465 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:44:10,466 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:44:10,466 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:44:10,467 - main - INFO - Response Status: 200
+2026-02-25 08:44:10,467 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:44:10,467 - main - INFO - === Request Completed [ID: 20260225084410130190032922] ===
+2026-02-25 08:44:10,467 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:44:10,589 - main - INFO - === Request Started [ID: 20260225084410130190026093] ===
+2026-02-25 08:44:10,589 - main - INFO - Method: GET
+2026-02-25 08:44:10,589 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:44:10,590 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:44:10,590 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:44:10,603 - main - INFO - Response Status: 200
+2026-02-25 08:44:10,603 - main - INFO - Processing Time: 0.014s
+2026-02-25 08:44:10,603 - main - INFO - === Request Completed [ID: 20260225084410130190026093] ===
+2026-02-25 08:44:10,604 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:44:29,129 - main - INFO - === Request Started [ID: 20260225084429130190026473] ===
+2026-02-25 08:44:29,129 - main - INFO - Method: POST
+2026-02-25 08:44:29,129 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 08:44:29,129 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:44:29,130 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:44:29,130 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:44:29,133 - main - INFO - Response Status: 200
+2026-02-25 08:44:29,133 - main - INFO - Processing Time: 0.004s
+2026-02-25 08:44:29,134 - main - INFO - === Request Completed [ID: 20260225084429130190026473] ===
+2026-02-25 08:44:29,134 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:48:49,163 - main - INFO - === Request Started [ID: 20260225084849130190027251] ===
+2026-02-25 08:48:49,163 - main - INFO - Method: POST
+2026-02-25 08:48:49,164 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 08:48:49,164 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:48:49,165 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '102', 'sec-ch-ua-platform': '"Windows"', 'authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc3MjA3NTY2OSwiaWF0IjoxNzcxOTg5MjY5fQ.eEXBLwQRUP6eLnuGdGdobQGF4OtGHfqp-Gfhq1Z8ePg', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'content-type': 'application/json', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:48:49,166 - main - INFO - Request Body: {"name": "Sarah Johnson", "age": 23, "email": "sarah@example.com", "course": "Data Science"}
+2026-02-25 08:48:49,168 - main - ERROR - Error occurred: 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'scheme'), 'msg': 'Field required', 'input': {'name': 'Sarah Johnson', 'age': 23, 'email': 'sarah@example.com', 'course': 'Data Science'}}
+  {'type': 'missing', 'loc': ('body', 'credentials'), 'msg': 'Field required', 'input': {'name': 'Sarah Johnson', 'age': 23, 'email': 'sarah@example.com', 'course': 'Data Science'}}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 489, in create_student
+    POST /gateway/students
+2026-02-25 08:48:49,169 - main - ERROR - Request: POST http://localhost:8000/gateway/students
+2026-02-25 08:48:49,170 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:48:49,170 - main - INFO - Response Status: 422
+2026-02-25 08:48:49,171 - main - INFO - Processing Time: 0.008s
+2026-02-25 08:48:49,171 - main - INFO - === Request Completed [ID: 20260225084849130190027251] ===
+2026-02-25 08:48:49,172 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:41,078 - main - INFO - === Request Started [ID: 20260225085141130190027422] ===
+2026-02-25 08:51:41,078 - main - INFO - Method: GET
+2026-02-25 08:51:41,079 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:51:41,079 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:41,079 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:41,079 - main - INFO - Response Status: 200
+2026-02-25 08:51:41,080 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:51:41,080 - main - INFO - === Request Completed [ID: 20260225085141130190027422] ===
+2026-02-25 08:51:41,080 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:41,267 - main - INFO - === Request Started [ID: 20260225085141130190044507] ===
+2026-02-25 08:51:41,267 - main - INFO - Method: GET
+2026-02-25 08:51:41,268 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:51:41,268 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:41,268 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:41,269 - main - INFO - Response Status: 200
+2026-02-25 08:51:41,269 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:51:41,269 - main - INFO - === Request Completed [ID: 20260225085141130190044507] ===
+2026-02-25 08:51:41,270 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:52,181 - main - INFO - === Request Started [ID: 20260225085152130190315746] ===
+2026-02-25 08:51:52,181 - main - INFO - Method: GET
+2026-02-25 08:51:52,182 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:51:52,182 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:52,182 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:52,183 - main - INFO - Response Status: 200
+2026-02-25 08:51:52,183 - main - INFO - Processing Time: 0.001s
+2026-02-25 08:51:52,183 - main - INFO - === Request Completed [ID: 20260225085152130190315746] ===
+2026-02-25 08:51:52,183 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:52,257 - main - INFO - === Request Started [ID: 20260225085152130190315831] ===
+2026-02-25 08:51:52,257 - main - INFO - Method: GET
+2026-02-25 08:51:52,257 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:51:52,258 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:52,258 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:52,259 - main - INFO - Response Status: 200
+2026-02-25 08:51:52,260 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:51:52,261 - main - INFO - === Request Completed [ID: 20260225085152130190315831] ===
+2026-02-25 08:51:52,261 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:52,358 - main - INFO - === Request Started [ID: 20260225085152130190035637] ===
+2026-02-25 08:51:52,358 - main - INFO - Method: GET
+2026-02-25 08:51:52,358 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:51:52,359 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:52,359 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:52,360 - main - INFO - Response Status: 200
+2026-02-25 08:51:52,360 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:51:52,360 - main - INFO - === Request Completed [ID: 20260225085152130190035637] ===
+2026-02-25 08:51:52,360 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:52,434 - main - INFO - === Request Started [ID: 20260225085152130190035813] ===
+2026-02-25 08:51:52,434 - main - INFO - Method: GET
+2026-02-25 08:51:52,435 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:51:52,435 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:52,435 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:52,436 - main - INFO - Response Status: 200
+2026-02-25 08:51:52,436 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:51:52,436 - main - INFO - === Request Completed [ID: 20260225085152130190035813] ===
+2026-02-25 08:51:52,436 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:55,327 - main - INFO - === Request Started [ID: 20260225085155130190046573] ===
+2026-02-25 08:51:55,328 - main - INFO - Method: GET
+2026-02-25 08:51:55,328 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:51:55,328 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:55,328 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:55,329 - main - INFO - Response Status: 200
+2026-02-25 08:51:55,329 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:51:55,329 - main - INFO - === Request Completed [ID: 20260225085155130190046573] ===
+2026-02-25 08:51:55,330 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:51:55,436 - main - INFO - === Request Started [ID: 20260225085155130190046768] ===
+2026-02-25 08:51:55,436 - main - INFO - Method: GET
+2026-02-25 08:51:55,436 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:51:55,436 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:51:55,437 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:51:55,438 - main - INFO - Response Status: 200
+2026-02-25 08:51:55,438 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:51:55,439 - main - INFO - === Request Completed [ID: 20260225085155130190046768] ===
+2026-02-25 08:51:55,439 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:52:39,054 - main - INFO - === Request Started [ID: 20260225085239170775883802] ===
+2026-02-25 08:52:39,054 - main - INFO - Method: GET
+2026-02-25 08:52:39,054 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 08:52:39,055 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:52:39,055 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'cache-control': 'max-age=0', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-ch-ua-platform': '"Windows"', 'upgrade-insecure-requests': '1', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'navigate', 'sec-fetch-user': '?1', 'sec-fetch-dest': 'document', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:52:39,056 - main - INFO - Response Status: 200
+2026-02-25 08:52:39,057 - main - INFO - Processing Time: 0.002s
+2026-02-25 08:52:39,057 - main - INFO - === Request Completed [ID: 20260225085239170775883802] ===
+2026-02-25 08:52:39,058 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:52:39,165 - main - INFO - === Request Started [ID: 20260225085239170775876973] ===
+2026-02-25 08:52:39,165 - main - INFO - Method: GET
+2026-02-25 08:52:39,166 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 08:52:39,166 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:52:39,166 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json,*/*', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:52:39,175 - main - INFO - Response Status: 200
+2026-02-25 08:52:39,175 - main - INFO - Processing Time: 0.010s
+2026-02-25 08:52:39,175 - main - INFO - === Request Completed [ID: 20260225085239170775876973] ===
+2026-02-25 08:52:39,175 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:52:53,452 - main - INFO - === Request Started [ID: 20260225085253170775877353] ===
+2026-02-25 08:52:53,452 - main - INFO - Method: POST
+2026-02-25 08:52:53,452 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 08:52:53,453 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:52:53,453 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:52:53,453 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:52:53,456 - main - INFO - Response Status: 200
+2026-02-25 08:52:53,456 - main - INFO - Processing Time: 0.004s
+2026-02-25 08:52:53,456 - main - INFO - === Request Completed [ID: 20260225085253170775877353] ===
+2026-02-25 08:52:53,457 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:54:36,869 - main - INFO - === Request Started [ID: 20260225085436170775878131] ===
+2026-02-25 08:54:36,870 - main - INFO - Method: POST
+2026-02-25 08:54:36,870 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 08:54:36,870 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:54:36,870 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'curl/8.16.0', 'accept': '*/*'}
+2026-02-25 08:54:36,870 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:54:36,872 - main - ERROR - Error occurred: 1 validation error:
+  {'type': 'missing', 'loc': ('body',), 'msg': 'Field required', 'input': None}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 489, in create_student
+    POST /gateway/students
+2026-02-25 08:54:36,872 - main - ERROR - Request: POST http://localhost:8000/gateway/students
+2026-02-25 08:54:36,872 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:54:36,872 - main - INFO - Response Status: 422
+2026-02-25 08:54:36,873 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:54:36,873 - main - INFO - === Request Completed [ID: 20260225085436170775878131] ===
+2026-02-25 08:54:36,873 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:55:00,586 - main - INFO - === Request Started [ID: 20260225085500170775878549] ===
+2026-02-25 08:55:00,586 - main - INFO - Method: POST
+2026-02-25 08:55:00,587 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 08:55:00,588 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:55:00,589 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'curl/8.16.0', 'accept': '*/*'}
+2026-02-25 08:55:00,589 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:55:00,591 - main - INFO - Response Status: 200
+2026-02-25 08:55:00,591 - main - INFO - Processing Time: 0.005s
+2026-02-25 08:55:00,592 - main - INFO - === Request Completed [ID: 20260225085500170775878549] ===
+2026-02-25 08:55:00,592 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:55:31,536 - main - INFO - === Request Started [ID: 20260225085531170775895333] ===
+2026-02-25 08:55:31,537 - main - INFO - Method: POST
+2026-02-25 08:55:31,537 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 08:55:31,537 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:55:31,537 - main - INFO - Headers: {'host': 'localhost:8000', 'user-agent': 'curl/8.16.0', 'accept': '*/*'}
+2026-02-25 08:55:31,538 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:55:31,538 - main - ERROR - Error occurred: 1 validation error:
+  {'type': 'missing', 'loc': ('body',), 'msg': 'Field required', 'input': None}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 489, in create_student
+    POST /gateway/students
+2026-02-25 08:55:31,539 - main - ERROR - Request: POST http://localhost:8000/gateway/students
+2026-02-25 08:55:31,539 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:55:31,539 - main - INFO - Response Status: 422
+2026-02-25 08:55:31,539 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:55:31,540 - main - INFO - === Request Completed [ID: 20260225085531170775895333] ===
+2026-02-25 08:55:31,540 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:57:47,841 - main - INFO - === Request Started [ID: 20260225085747170776195264] ===
+2026-02-25 08:57:47,842 - main - INFO - Method: POST
+2026-02-25 08:57:47,842 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 08:57:47,842 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:57:47,842 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '0', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:57:47,843 - main - INFO - Request Body: Unable to parse JSON
+2026-02-25 08:57:47,844 - main - INFO - Response Status: 200
+2026-02-25 08:57:47,844 - main - INFO - Processing Time: 0.003s
+2026-02-25 08:57:47,845 - main - INFO - === Request Completed [ID: 20260225085747170776195264] ===
+2026-02-25 08:57:47,845 - main - INFO - ------------------------------------------------------------
+2026-02-25 08:59:01,145 - main - INFO - === Request Started [ID: 20260225085901170776195400] ===
+2026-02-25 08:59:01,146 - main - INFO - Method: POST
+2026-02-25 08:59:01,146 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 08:59:01,146 - main - INFO - Client: 127.0.0.1
+2026-02-25 08:59:01,147 - main - INFO - Headers: {'host': 'localhost:8000', 'connection': 'keep-alive', 'content-length': '102', 'sec-ch-ua-platform': '"Windows"', 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36', 'accept': 'application/json', 'sec-ch-ua': '"Not:A-Brand";v="99", "Google Chrome";v="145", "Chromium";v="145"', 'content-type': 'application/json', 'sec-ch-ua-mobile': '?0', 'origin': 'http://localhost:8000', 'sec-fetch-site': 'same-origin', 'sec-fetch-mode': 'cors', 'sec-fetch-dest': 'empty', 'referer': 'http://localhost:8000/docs', 'accept-encoding': 'gzip, deflate, br, zstd', 'accept-language': 'en-US,en;q=0.9,si;q=0.8', 'cookie': 'AMP_MKTG_8f1ede8e9c=JTdCJTdE; AMP_8f1ede8e9c=JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmYmZiMmRmYS1mMTVmLTRlYmItOTlkZS0wM2U1ZmI3MTA3YzMlMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjJjYzc0NTU4NS00ZWVhLTRiMjQtOWZkZS0zNjIzZjI5MDUyNzYlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzcxOTg3ODUzMjExJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlN0Q='}
+2026-02-25 08:59:01,148 - main - INFO - Request Body: {"name": "Sarah Johnson", "age": 23, "email": "sarah@example.com", "course": "Data Science"}
+2026-02-25 08:59:01,149 - main - ERROR - Error occurred: 2 validation errors:
+  {'type': 'missing', 'loc': ('body', 'scheme'), 'msg': 'Field required', 'input': {'name': 'Sarah Johnson', 'age': 23, 'email': 'sarah@example.com', 'course': 'Data Science'}}
+  {'type': 'missing', 'loc': ('body', 'credentials'), 'msg': 'Field required', 'input': {'name': 'Sarah Johnson', 'age': 23, 'email': 'sarah@example.com', 'course': 'Data Science'}}
+
+  File "C:\Users\Piuminda Jayaweera\Desktop\MTIT\lab03\microservices-fastapi\gateway\main.py", line 489, in create_student
+    POST /gateway/students
+2026-02-25 08:59:01,150 - main - ERROR - Request: POST http://localhost:8000/gateway/students
+2026-02-25 08:59:01,150 - main - ERROR - Client: 127.0.0.1
+2026-02-25 08:59:01,151 - main - INFO - Response Status: 422
+2026-02-25 08:59:01,151 - main - INFO - Processing Time: 0.006s
+2026-02-25 08:59:01,151 - main - INFO - === Request Completed [ID: 20260225085901170776195400] ===
+2026-02-25 08:59:01,151 - main - INFO - ------------------------------------------------------------
+2026-02-25 09:06:41,296 - main - INFO - === Request Started [ID: 20260225090641149739321370] ===
+2026-02-25 09:06:41,296 - main - INFO - Method: POST
+2026-02-25 09:06:41,297 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 09:06:41,299 - main - ERROR - Error occurred: 401: Not authenticated
+2026-02-25 09:06:41,300 - main - INFO - Response Status: 401
+2026-02-25 09:06:41,301 - main - INFO - Processing Time: 0.005s
+2026-02-25 09:06:41,301 - main - INFO - === Request Completed [ID: 20260225090641149739321370] ===
+2026-02-25 09:06:57,005 - main - INFO - === Request Started [ID: 20260225090657149739317673] ===
+2026-02-25 09:06:57,005 - main - INFO - Method: POST
+2026-02-25 09:06:57,005 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 09:06:57,007 - main - INFO - Response Status: 200
+2026-02-25 09:06:57,007 - main - INFO - Processing Time: 0.002s
+2026-02-25 09:06:57,007 - main - INFO - === Request Completed [ID: 20260225090657149739317673] ===
+2026-02-25 09:07:48,785 - main - INFO - === Request Started [ID: 20260225090748149739317853] ===
+2026-02-25 09:07:48,786 - main - INFO - Method: POST
+2026-02-25 09:07:48,786 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 09:07:48,788 - main - INFO - Forwarding: POST http://localhost:8001/api/students
+2026-02-25 09:07:49,588 - httpx - INFO - HTTP Request: POST http://localhost:8001/api/students "HTTP/1.1 201 Created"
+2026-02-25 09:07:49,589 - main - INFO - Response Status: 201
+2026-02-25 09:07:49,590 - main - INFO - Processing Time: 0.805s
+2026-02-25 09:07:49,590 - main - INFO - === Request Completed [ID: 20260225090748149739317853] ===
+2026-02-25 09:09:29,365 - main - INFO - === Request Started [ID: 20260225090929149739314922] ===
+2026-02-25 09:09:29,366 - main - INFO - Method: POST
+2026-02-25 09:09:29,366 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 09:09:29,368 - main - INFO - Forwarding: POST http://localhost:8001/api/students
+2026-02-25 09:09:30,121 - httpx - INFO - HTTP Request: POST http://localhost:8001/api/students "HTTP/1.1 201 Created"
+2026-02-25 09:09:30,125 - main - INFO - Response Status: 201
+2026-02-25 09:09:30,126 - main - INFO - Processing Time: 0.760s
+2026-02-25 09:09:30,127 - main - INFO - === Request Completed [ID: 20260225090929149739314922] ===
+2026-02-25 09:20:54,305 - main - INFO - === Request Started [ID: 20260225092054174066316293] ===
+2026-02-25 09:20:54,306 - main - INFO - Method: GET
+2026-02-25 09:20:54,306 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 09:20:54,310 - main - INFO - Response Status: 200
+2026-02-25 09:20:54,311 - main - INFO - Processing Time: 0.005s
+2026-02-25 09:20:54,311 - main - INFO - === Request Completed [ID: 20260225092054174066316293] ===
+2026-02-25 09:21:19,974 - main - INFO - === Request Started [ID: 20260225092119174066312697] ===
+2026-02-25 09:21:19,974 - main - INFO - Method: GET
+2026-02-25 09:21:19,975 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 09:21:19,983 - main - INFO - Response Status: 200
+2026-02-25 09:21:19,983 - main - INFO - Processing Time: 0.009s
+2026-02-25 09:21:19,983 - main - INFO - === Request Completed [ID: 20260225092119174066312697] ===
+2026-02-25 09:21:21,277 - main - INFO - === Request Started [ID: 20260225092121174066312877] ===
+2026-02-25 09:21:21,277 - main - INFO - Method: GET
+2026-02-25 09:21:21,278 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 09:21:21,278 - main - INFO - Response Status: 200
+2026-02-25 09:21:21,278 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:21:21,278 - main - INFO - === Request Completed [ID: 20260225092121174066312877] ===
+2026-02-25 09:21:21,344 - main - INFO - === Request Started [ID: 20260225092121174066310966] ===
+2026-02-25 09:21:21,344 - main - INFO - Method: GET
+2026-02-25 09:21:21,344 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 09:21:21,345 - main - INFO - Response Status: 200
+2026-02-25 09:21:21,345 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:21:21,346 - main - INFO - === Request Completed [ID: 20260225092121174066310966] ===
+2026-02-25 09:21:40,984 - main - INFO - === Request Started [ID: 20260225092140174066311118] ===
+2026-02-25 09:21:40,984 - main - INFO - Method: POST
+2026-02-25 09:21:40,984 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 09:21:41,023 - main - INFO - Response Status: 200
+2026-02-25 09:21:41,024 - main - INFO - Processing Time: 0.039s
+2026-02-25 09:21:41,024 - main - INFO - === Request Completed [ID: 20260225092140174066311118] ===
+2026-02-25 09:24:18,725 - main - INFO - === Request Started [ID: 20260225092418174066309629] ===
+2026-02-25 09:24:18,726 - main - INFO - Method: GET
+2026-02-25 09:24:18,726 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 09:24:18,728 - main - INFO - Response Status: 200
+2026-02-25 09:24:18,728 - main - INFO - Processing Time: 0.003s
+2026-02-25 09:24:18,729 - main - INFO - === Request Completed [ID: 20260225092418174066309629] ===
+2026-02-25 09:24:18,808 - main - INFO - === Request Started [ID: 20260225092418174066299293] ===
+2026-02-25 09:24:18,808 - main - INFO - Method: GET
+2026-02-25 09:24:18,809 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 09:24:18,809 - main - INFO - Response Status: 200
+2026-02-25 09:24:18,810 - main - INFO - Processing Time: 0.002s
+2026-02-25 09:24:18,810 - main - INFO - === Request Completed [ID: 20260225092418174066299293] ===
+2026-02-25 09:24:38,221 - main - INFO - === Request Started [ID: 20260225092438174066299582] ===
+2026-02-25 09:24:38,221 - main - INFO - Method: POST
+2026-02-25 09:24:38,221 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 09:24:38,222 - main - INFO - Response Status: 200
+2026-02-25 09:24:38,222 - main - INFO - Processing Time: 0.002s
+2026-02-25 09:24:38,223 - main - INFO - === Request Completed [ID: 20260225092438174066299582] ===
+2026-02-25 09:25:28,966 - main - INFO - === Request Started [ID: 20260225092528174066263957] ===
+2026-02-25 09:25:28,967 - main - INFO - Method: POST
+2026-02-25 09:25:28,967 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 09:25:28,969 - main - ERROR - Error occurred: 401: Not authenticated
+2026-02-25 09:25:28,970 - main - INFO - Response Status: 401
+2026-02-25 09:25:28,970 - main - INFO - Processing Time: 0.004s
+2026-02-25 09:25:28,971 - main - INFO - === Request Completed [ID: 20260225092528174066263957] ===
+2026-02-25 09:25:42,640 - main - INFO - === Request Started [ID: 20260225092542174066264037] ===
+2026-02-25 09:25:42,641 - main - INFO - Method: GET
+2026-02-25 09:25:42,641 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 09:25:42,641 - main - INFO - Response Status: 200
+2026-02-25 09:25:42,642 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:25:42,642 - main - INFO - === Request Completed [ID: 20260225092542174066264037] ===
+2026-02-25 09:25:42,716 - main - INFO - === Request Started [ID: 20260225092542174066330025] ===
+2026-02-25 09:25:42,716 - main - INFO - Method: GET
+2026-02-25 09:25:42,716 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 09:25:42,717 - main - INFO - Response Status: 200
+2026-02-25 09:25:42,717 - main - INFO - Processing Time: 0.002s
+2026-02-25 09:25:42,717 - main - INFO - === Request Completed [ID: 20260225092542174066330025] ===
+2026-02-25 09:25:42,807 - main - INFO - === Request Started [ID: 20260225092542174066330055] ===
+2026-02-25 09:25:42,808 - main - INFO - Method: GET
+2026-02-25 09:25:42,808 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 09:25:42,808 - main - INFO - Response Status: 200
+2026-02-25 09:25:42,809 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:25:42,809 - main - INFO - === Request Completed [ID: 20260225092542174066330055] ===
+2026-02-25 09:25:42,945 - main - INFO - === Request Started [ID: 20260225092542174066329575] ===
+2026-02-25 09:25:42,945 - main - INFO - Method: GET
+2026-02-25 09:25:42,945 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 09:25:42,946 - main - INFO - Response Status: 200
+2026-02-25 09:25:42,946 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:25:42,946 - main - INFO - === Request Completed [ID: 20260225092542174066329575] ===
+2026-02-25 09:25:42,959 - main - INFO - === Request Started [ID: 20260225092542174066329505] ===
+2026-02-25 09:25:42,959 - main - INFO - Method: GET
+2026-02-25 09:25:42,959 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 09:25:42,960 - main - INFO - Response Status: 200
+2026-02-25 09:25:42,960 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:25:42,960 - main - INFO - === Request Completed [ID: 20260225092542174066329505] ===
+2026-02-25 09:25:43,052 - main - INFO - === Request Started [ID: 20260225092543174066298537] ===
+2026-02-25 09:25:43,053 - main - INFO - Method: GET
+2026-02-25 09:25:43,053 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 09:25:43,054 - main - INFO - Response Status: 200
+2026-02-25 09:25:43,054 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:25:43,054 - main - INFO - === Request Completed [ID: 20260225092543174066298537] ===
+2026-02-25 09:28:20,165 - main - INFO - === Request Started [ID: 20260225092820174066268561] ===
+2026-02-25 09:28:20,165 - main - INFO - Method: POST
+2026-02-25 09:28:20,165 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 09:28:20,166 - main - INFO - Response Status: 200
+2026-02-25 09:28:20,166 - main - INFO - Processing Time: 0.001s
+2026-02-25 09:28:20,167 - main - INFO - === Request Completed [ID: 20260225092820174066268561] ===
+2026-02-25 09:29:32,623 - main - INFO - === Request Started [ID: 20260225092932174066268669] ===
+2026-02-25 09:29:32,624 - main - INFO - Method: POST
+2026-02-25 09:29:32,624 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 09:29:32,626 - main - INFO - Forwarding: POST http://localhost:8001/api/students
+2026-02-25 09:29:33,475 - httpx - INFO - HTTP Request: POST http://localhost:8001/api/students "HTTP/1.1 201 Created"
+2026-02-25 09:29:33,477 - main - INFO - Response Status: 201
+2026-02-25 09:29:33,478 - main - INFO - Processing Time: 0.854s
+2026-02-25 09:29:33,478 - main - INFO - === Request Completed [ID: 20260225092932174066268669] ===
+2026-02-25 09:29:48,198 - main - INFO - === Request Started [ID: 20260225092948174066253542] ===
+2026-02-25 09:29:48,198 - main - INFO - Method: GET
+2026-02-25 09:29:48,198 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 09:29:48,200 - main - ERROR - Error occurred: 401: Not authenticated
+2026-02-25 09:29:48,200 - main - INFO - Response Status: 401
+2026-02-25 09:29:48,200 - main - INFO - Processing Time: 0.002s
+2026-02-25 09:29:48,201 - main - INFO - === Request Completed [ID: 20260225092948174066253542] ===
+2026-02-25 09:30:21,984 - main - INFO - === Request Started [ID: 20260225093021174066328096] ===
+2026-02-25 09:30:21,984 - main - INFO - Method: GET
+2026-02-25 09:30:21,985 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 09:30:21,985 - main - INFO - Forwarding: GET http://localhost:8001/api/students
+2026-02-25 09:30:22,696 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students "HTTP/1.1 200 OK"
+2026-02-25 09:30:22,699 - main - INFO - Response Status: 200
+2026-02-25 09:30:22,700 - main - INFO - Processing Time: 0.715s
+2026-02-25 09:30:22,700 - main - INFO - === Request Completed [ID: 20260225093021174066328096] ===
+2026-02-25 10:36:06,403 - main - INFO - === Request Started [ID: 20260225103606174066338137] ===
+2026-02-25 10:36:06,405 - main - INFO - Method: POST
+2026-02-25 10:36:06,406 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 10:36:06,415 - main - INFO - Response Status: 200
+2026-02-25 10:36:06,416 - main - INFO - Processing Time: 0.013s
+2026-02-25 10:36:06,416 - main - INFO - === Request Completed [ID: 20260225103606174066338137] ===
+2026-02-25 10:37:31,578 - main - INFO - === Request Started [ID: 20260225103731174066338177] ===
+2026-02-25 10:37:31,579 - main - INFO - Method: POST
+2026-02-25 10:37:31,579 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 10:37:31,580 - main - INFO - Response Status: 200
+2026-02-25 10:37:31,580 - main - INFO - Processing Time: 0.001s
+2026-02-25 10:37:31,580 - main - INFO - === Request Completed [ID: 20260225103731174066338177] ===
+2026-02-25 10:38:31,110 - main - INFO - === Request Started [ID: 20260225103831174066338157] ===
+2026-02-25 10:38:31,110 - main - INFO - Method: GET
+2026-02-25 10:38:31,111 - main - INFO - URL: http://localhost:8000/gateway/protected
+2026-02-25 10:38:31,115 - main - INFO - Response Status: 200
+2026-02-25 10:38:31,115 - main - INFO - Processing Time: 0.005s
+2026-02-25 10:38:31,115 - main - INFO - === Request Completed [ID: 20260225103831174066338157] ===
+2026-02-25 10:39:12,329 - main - INFO - === Request Started [ID: 20260225103912174066630627] ===
+2026-02-25 10:39:12,329 - main - INFO - Method: GET
+2026-02-25 10:39:12,330 - main - INFO - URL: http://localhost:8000/gateway/students/999
+2026-02-25 10:39:12,331 - main - INFO - Forwarding: GET http://localhost:8001/api/students/999
+2026-02-25 10:39:13,145 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students/999 "HTTP/1.1 404 Not Found"
+2026-02-25 10:39:13,147 - main - INFO - Response Status: 404
+2026-02-25 10:39:13,147 - main - INFO - Processing Time: 0.818s
+2026-02-25 10:39:13,148 - main - INFO - === Request Completed [ID: 20260225103912174066630627] ===
+2026-02-25 10:43:27,481 - main - INFO - === Request Started [ID: 20260225104327174066337967] ===
+2026-02-25 10:43:27,481 - main - INFO - Method: POST
+2026-02-25 10:43:27,481 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 10:43:27,482 - main - INFO - Response Status: 307
+2026-02-25 10:43:27,482 - main - INFO - Processing Time: 0.001s
+2026-02-25 10:43:27,482 - main - INFO - === Request Completed [ID: 20260225104327174066337967] ===
+2026-02-25 10:43:27,485 - main - INFO - === Request Started [ID: 20260225104327174066338077] ===
+2026-02-25 10:43:27,485 - main - INFO - Method: POST
+2026-02-25 10:43:27,485 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 10:43:27,488 - main - ERROR - Error occurred: Expecting value: line 1 column 1 (char 0)
+2026-02-25 10:56:09,400 - main - INFO - === Request Started [ID: 20260225105609126551640069] ===
+2026-02-25 10:56:09,400 - main - INFO - Method: DELETE
+2026-02-25 10:56:09,401 - main - INFO - URL: http://localhost:8000/gateway/students/6
+2026-02-25 10:56:09,402 - main - INFO - Forwarding: DELETE http://localhost:8001/api/students/6
+2026-02-25 10:56:10,185 - httpx - INFO - HTTP Request: DELETE http://localhost:8001/api/students/6 "HTTP/1.1 404 Not Found"
+2026-02-25 10:56:10,189 - main - INFO - Response Status: 404
+2026-02-25 10:56:10,190 - main - INFO - Processing Time: 0.789s
+2026-02-25 10:56:10,190 - main - INFO - === Request Completed [ID: 20260225105609126551640069] ===
+2026-02-25 10:56:14,281 - main - INFO - === Request Started [ID: 20260225105614126551635809] ===
+2026-02-25 10:56:14,281 - main - INFO - Method: DELETE
+2026-02-25 10:56:14,282 - main - INFO - URL: http://localhost:8000/gateway/students/5
+2026-02-25 10:56:14,282 - main - INFO - Forwarding: DELETE http://localhost:8001/api/students/5
+2026-02-25 10:56:15,051 - httpx - INFO - HTTP Request: DELETE http://localhost:8001/api/students/5 "HTTP/1.1 204 No Content"
+2026-02-25 10:56:15,053 - main - INFO - Response Status: 204
+2026-02-25 10:56:15,054 - main - INFO - Processing Time: 0.772s
+2026-02-25 10:56:15,054 - main - INFO - === Request Completed [ID: 20260225105614126551635809] ===
+2026-02-25 10:56:15,055 - main - ERROR - Error occurred: Too much data for declared Content-Length
+2026-02-25 10:56:32,944 - main - INFO - === Request Started [ID: 20260225105632126551957589] ===
+2026-02-25 10:56:32,944 - main - INFO - Method: DELETE
+2026-02-25 10:56:32,944 - main - INFO - URL: http://localhost:8000/gateway/students/4
+2026-02-25 10:56:32,945 - main - INFO - Forwarding: DELETE http://localhost:8001/api/students/4
+2026-02-25 10:56:33,727 - httpx - INFO - HTTP Request: DELETE http://localhost:8001/api/students/4 "HTTP/1.1 204 No Content"
+2026-02-25 10:56:33,730 - main - INFO - Response Status: 204
+2026-02-25 10:56:33,730 - main - INFO - Processing Time: 0.786s
+2026-02-25 10:56:33,730 - main - INFO - === Request Completed [ID: 20260225105632126551957589] ===
+2026-02-25 10:56:33,731 - main - ERROR - Error occurred: Too much data for declared Content-Length
+2026-02-25 10:56:38,179 - main - INFO - === Request Started [ID: 20260225105638126551650102] ===
+2026-02-25 10:56:38,179 - main - INFO - Method: GET
+2026-02-25 10:56:38,179 - main - INFO - URL: http://localhost:8000/gateway/students/4
+2026-02-25 10:56:38,180 - main - INFO - Forwarding: GET http://localhost:8001/api/students/4
+2026-02-25 10:56:38,885 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students/4 "HTTP/1.1 404 Not Found"
+2026-02-25 10:56:38,888 - main - INFO - Response Status: 404
+2026-02-25 10:56:38,889 - main - INFO - Processing Time: 0.710s
+2026-02-25 10:56:38,890 - main - INFO - === Request Completed [ID: 20260225105638126551650102] ===
+2026-02-25 10:56:41,795 - main - INFO - === Request Started [ID: 20260225105641126551650273] ===
+2026-02-25 10:56:41,795 - main - INFO - Method: GET
+2026-02-25 10:56:41,796 - main - INFO - URL: http://localhost:8000/gateway/students/3
+2026-02-25 10:56:41,796 - main - INFO - Forwarding: GET http://localhost:8001/api/students/3
+2026-02-25 10:56:42,560 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students/3 "HTTP/1.1 200 OK"
+2026-02-25 10:56:42,562 - main - INFO - Response Status: 200
+2026-02-25 10:56:42,562 - main - INFO - Processing Time: 0.767s
+2026-02-25 10:56:42,562 - main - INFO - === Request Completed [ID: 20260225105641126551650273] ===
+2026-02-25 10:56:51,057 - main - INFO - === Request Started [ID: 20260225105651126551943965] ===
+2026-02-25 10:56:51,058 - main - INFO - Method: GET
+2026-02-25 10:56:51,058 - main - INFO - URL: http://localhost:8000/gateway/students/4
+2026-02-25 10:56:51,058 - main - INFO - Forwarding: GET http://localhost:8001/api/students/4
+2026-02-25 10:56:51,737 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students/4 "HTTP/1.1 404 Not Found"
+2026-02-25 10:56:51,739 - main - INFO - Response Status: 404
+2026-02-25 10:56:51,739 - main - INFO - Processing Time: 0.681s
+2026-02-25 10:56:51,739 - main - INFO - === Request Completed [ID: 20260225105651126551943965] ===
+2026-02-25 11:00:19,335 - main - INFO - === Request Started [ID: 20260225110019126551935355] ===
+2026-02-25 11:00:19,337 - main - INFO - Method: GET
+2026-02-25 11:00:19,337 - main - INFO - URL: http://localhost:8000/docs
+2026-02-25 11:00:19,338 - main - INFO - Response Status: 200
+2026-02-25 11:00:19,339 - main - INFO - Processing Time: 0.003s
+2026-02-25 11:00:19,339 - main - INFO - === Request Completed [ID: 20260225110019126551935355] ===
+2026-02-25 11:00:19,450 - main - INFO - === Request Started [ID: 20260225110019126551935219] ===
+2026-02-25 11:00:19,451 - main - INFO - Method: GET
+2026-02-25 11:00:19,451 - main - INFO - URL: http://localhost:8000/openapi.json
+2026-02-25 11:00:19,469 - main - INFO - Response Status: 200
+2026-02-25 11:00:19,470 - main - INFO - Processing Time: 0.019s
+2026-02-25 11:00:19,470 - main - INFO - === Request Completed [ID: 20260225110019126551935219] ===
+2026-02-25 11:03:43,417 - main - INFO - === Request Started [ID: 20260225110343126551586725] ===
+2026-02-25 11:03:43,418 - main - INFO - Method: POST
+2026-02-25 11:03:43,418 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 11:03:43,418 - main - INFO - Response Status: 307
+2026-02-25 11:03:43,419 - main - INFO - Processing Time: 0.001s
+2026-02-25 11:03:43,419 - main - INFO - === Request Completed [ID: 20260225110343126551586725] ===
+2026-02-25 11:03:43,422 - main - INFO - === Request Started [ID: 20260225110343126551931749] ===
+2026-02-25 11:03:43,422 - main - INFO - Method: POST
+2026-02-25 11:03:43,422 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:03:43,424 - main - ERROR - Error occurred: Expecting value: line 1 column 1 (char 0)
+2026-02-25 11:03:52,677 - main - INFO - === Request Started [ID: 2026022511035276201948165] ===
+2026-02-25 11:03:52,681 - main - INFO - Method: POST
+2026-02-25 11:03:52,682 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 11:03:52,683 - main - INFO - Response Status: 307
+2026-02-25 11:03:52,684 - main - INFO - Processing Time: 0.006s
+2026-02-25 11:03:52,684 - main - INFO - === Request Completed [ID: 2026022511035276201948165] ===
+2026-02-25 11:03:52,688 - main - INFO - === Request Started [ID: 2026022511035276201944269] ===
+2026-02-25 11:03:52,689 - main - INFO - Method: POST
+2026-02-25 11:03:52,690 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:03:52,712 - main - ERROR - Error occurred: Expecting value: line 1 column 1 (char 0)
+2026-02-25 11:05:27,260 - main - INFO - === Request Started [ID: 2026022511052776201944849] ===
+2026-02-25 11:05:27,260 - main - INFO - Method: POST
+2026-02-25 11:05:27,261 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 11:05:27,261 - main - INFO - Response Status: 307
+2026-02-25 11:05:27,261 - main - INFO - Processing Time: 0.001s
+2026-02-25 11:05:27,262 - main - INFO - === Request Completed [ID: 2026022511052776201944849] ===
+2026-02-25 11:05:27,264 - main - INFO - === Request Started [ID: 2026022511052776201957514] ===
+2026-02-25 11:05:27,264 - main - INFO - Method: POST
+2026-02-25 11:05:27,264 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:05:27,265 - main - INFO - Forwarding: POST http://localhost:8001/api/students
+2026-02-25 11:05:28,015 - httpx - INFO - HTTP Request: POST http://localhost:8001/api/students "HTTP/1.1 201 Created"
+2026-02-25 11:05:28,017 - main - INFO - Response Status: 201
+2026-02-25 11:05:28,017 - main - INFO - Processing Time: 0.753s
+2026-02-25 11:05:28,018 - main - INFO - === Request Completed [ID: 2026022511052776201957514] ===
+2026-02-25 11:07:31,483 - main - INFO - === Request Started [ID: 2026022511073176201957647] ===
+2026-02-25 11:07:31,483 - main - INFO - Method: GET
+2026-02-25 11:07:31,484 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 11:07:31,484 - main - INFO - Response Status: 307
+2026-02-25 11:07:31,484 - main - INFO - Processing Time: 0.001s
+2026-02-25 11:07:31,485 - main - INFO - === Request Completed [ID: 2026022511073176201957647] ===
+2026-02-25 11:07:31,488 - main - INFO - === Request Started [ID: 2026022511073176201941645] ===
+2026-02-25 11:07:31,488 - main - INFO - Method: GET
+2026-02-25 11:07:31,488 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:07:31,489 - main - INFO - Forwarding: GET http://localhost:8001/api/students
+2026-02-25 11:07:32,191 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students "HTTP/1.1 200 OK"
+2026-02-25 11:07:32,194 - main - INFO - Response Status: 200
+2026-02-25 11:07:32,194 - main - INFO - Processing Time: 0.706s
+2026-02-25 11:07:32,194 - main - INFO - === Request Completed [ID: 2026022511073176201941645] ===
+2026-02-25 11:10:28,113 - main - INFO - === Request Started [ID: 2026022511102876201931114] ===
+2026-02-25 11:10:28,113 - main - INFO - Method: GET
+2026-02-25 11:10:28,114 - main - INFO - URL: http://localhost:8000/gateway/students/3
+2026-02-25 11:10:28,115 - main - INFO - Forwarding: GET http://localhost:8001/api/students/3
+2026-02-25 11:10:28,862 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students/3 "HTTP/1.1 200 OK"
+2026-02-25 11:10:28,866 - main - INFO - Response Status: 200
+2026-02-25 11:10:28,867 - main - INFO - Processing Time: 0.754s
+2026-02-25 11:10:28,868 - main - INFO - === Request Completed [ID: 2026022511102876201931114] ===
+2026-02-25 11:15:17,826 - main - INFO - === Request Started [ID: 2026022511151776203372923] ===
+2026-02-25 11:15:17,826 - main - INFO - Method: PUT
+2026-02-25 11:15:17,827 - main - INFO - URL: http://localhost:8000/gateway/students/3
+2026-02-25 11:15:17,828 - main - INFO - Forwarding: PUT http://localhost:8001/api/students/3
+2026-02-25 11:15:18,542 - httpx - INFO - HTTP Request: PUT http://localhost:8001/api/students/3 "HTTP/1.1 200 OK"
+2026-02-25 11:15:18,546 - main - INFO - Response Status: 200
+2026-02-25 11:15:18,546 - main - INFO - Processing Time: 0.720s
+2026-02-25 11:15:18,547 - main - INFO - === Request Completed [ID: 2026022511151776203372923] ===
+2026-02-25 11:21:14,232 - main - INFO - === Request Started [ID: 2026022511211476203384005] ===
+2026-02-25 11:21:14,233 - main - INFO - Method: POST
+2026-02-25 11:21:14,233 - main - INFO - URL: http://localhost:8000/auth/login?username=user&password=user123
+2026-02-25 11:21:14,234 - main - INFO - Response Status: 200
+2026-02-25 11:21:14,234 - main - INFO - Processing Time: 0.002s
+2026-02-25 11:21:14,235 - main - INFO - === Request Completed [ID: 2026022511211476203384005] ===
+2026-02-25 11:22:56,934 - main - INFO - === Request Started [ID: 2026022511225676203383829] ===
+2026-02-25 11:22:56,934 - main - INFO - Method: POST
+2026-02-25 11:22:56,934 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:22:56,935 - main - INFO - Forwarding: POST http://localhost:8001/api/students
+2026-02-25 11:22:57,681 - httpx - INFO - HTTP Request: POST http://localhost:8001/api/students "HTTP/1.1 201 Created"
+2026-02-25 11:22:57,683 - main - INFO - Response Status: 201
+2026-02-25 11:22:57,683 - main - INFO - Processing Time: 0.749s
+2026-02-25 11:22:57,683 - main - INFO - === Request Completed [ID: 2026022511225676203383829] ===
+2026-02-25 11:25:16,279 - main - INFO - === Request Started [ID: 20260225112516141703836677] ===
+2026-02-25 11:25:16,280 - main - INFO - Method: POST
+2026-02-25 11:25:16,280 - main - INFO - URL: http://localhost:8000/auth/login?username=admin&password=admin123
+2026-02-25 11:25:16,281 - main - INFO - Response Status: 200
+2026-02-25 11:25:16,282 - main - INFO - Processing Time: 0.002s
+2026-02-25 11:25:16,282 - main - INFO - === Request Completed [ID: 20260225112516141703836677] ===
+2026-02-25 11:25:24,754 - main - INFO - === Request Started [ID: 20260225112524141703832981] ===
+2026-02-25 11:25:24,754 - main - INFO - Method: POST
+2026-02-25 11:25:24,755 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:25:24,758 - main - ERROR - Error occurred: 401: Invalid token
+2026-02-25 11:25:24,759 - main - INFO - Response Status: 401
+2026-02-25 11:25:24,759 - main - INFO - Processing Time: 0.005s
+2026-02-25 11:25:24,759 - main - INFO - === Request Completed [ID: 20260225112524141703832981] ===
+2026-02-25 11:26:11,741 - main - INFO - === Request Started [ID: 20260225112611141703833161] ===
+2026-02-25 11:26:11,741 - main - INFO - Method: POST
+2026-02-25 11:26:11,741 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:26:11,742 - main - ERROR - Error occurred: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-02-25 11:27:21,127 - main - INFO - === Request Started [ID: 20260225112721102837625861] ===
+2026-02-25 11:27:21,128 - main - INFO - Method: POST
+2026-02-25 11:27:21,128 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 11:27:21,129 - main - INFO - Response Status: 307
+2026-02-25 11:27:21,129 - main - INFO - Processing Time: 0.002s
+2026-02-25 11:27:21,129 - main - INFO - === Request Completed [ID: 20260225112721102837625861] ===
+2026-02-25 11:27:21,133 - main - INFO - === Request Started [ID: 20260225112721102837622125] ===
+2026-02-25 11:27:21,133 - main - INFO - Method: POST
+2026-02-25 11:27:21,134 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:27:21,145 - main - INFO - Forwarding: POST http://localhost:8001/api/students
+2026-02-25 11:27:21,893 - httpx - INFO - HTTP Request: POST http://localhost:8001/api/students "HTTP/1.1 201 Created"
+2026-02-25 11:27:21,895 - main - INFO - Response Status: 201
+2026-02-25 11:27:21,895 - main - INFO - Processing Time: 0.762s
+2026-02-25 11:27:21,895 - main - INFO - === Request Completed [ID: 20260225112721102837622125] ===
+2026-02-25 11:27:27,673 - main - INFO - === Request Started [ID: 20260225112727102837622345] ===
+2026-02-25 11:27:27,674 - main - INFO - Method: GET
+2026-02-25 11:27:27,674 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 11:27:27,674 - main - INFO - Response Status: 307
+2026-02-25 11:27:27,675 - main - INFO - Processing Time: 0.001s
+2026-02-25 11:27:27,675 - main - INFO - === Request Completed [ID: 20260225112727102837622345] ===
+2026-02-25 11:27:27,677 - main - INFO - === Request Started [ID: 20260225112727102837620534] ===
+2026-02-25 11:27:27,678 - main - INFO - Method: GET
+2026-02-25 11:27:27,678 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:27:27,680 - main - INFO - Forwarding: GET http://localhost:8001/api/students
+2026-02-25 11:27:28,412 - httpx - INFO - HTTP Request: GET http://localhost:8001/api/students "HTTP/1.1 200 OK"
+2026-02-25 11:27:28,415 - main - INFO - Response Status: 200
+2026-02-25 11:27:28,415 - main - INFO - Processing Time: 0.738s
+2026-02-25 11:27:28,415 - main - INFO - === Request Completed [ID: 20260225112727102837620534] ===
+2026-02-25 11:29:40,998 - main - INFO - === Request Started [ID: 20260225112940102837636633] ===
+2026-02-25 11:29:40,998 - main - INFO - Method: POST
+2026-02-25 11:29:40,999 - main - INFO - URL: http://localhost:8000/gateway/students/
+2026-02-25 11:29:40,999 - main - INFO - Response Status: 307
+2026-02-25 11:29:40,999 - main - INFO - Processing Time: 0.001s
+2026-02-25 11:29:41,000 - main - INFO - === Request Completed [ID: 20260225112940102837636633] ===
+2026-02-25 11:29:41,002 - main - INFO - === Request Started [ID: 20260225112941102837986849] ===
+2026-02-25 11:29:41,002 - main - INFO - Method: POST
+2026-02-25 11:29:41,002 - main - INFO - URL: http://localhost:8000/gateway/students
+2026-02-25 11:29:41,005 - main - INFO - Forwarding: POST http://localhost:8001/api/students
+2026-02-25 11:29:41,840 - httpx - INFO - HTTP Request: POST http://localhost:8001/api/students "HTTP/1.1 201 Created"
+2026-02-25 11:29:41,842 - main - INFO - Response Status: 201
+2026-02-25 11:29:41,842 - main - INFO - Processing Time: 0.840s
+2026-02-25 11:29:41,843 - main - INFO - === Request Completed [ID: 20260225112941102837986849] ===

@@ -1,0 +1,25 @@
+give this codesnap worknig way-📁 microservices-fastapi/                      (Root directory)
+│
+├── 📄 requirements.txt                         (Dependencies list)
+├── 📄 test_api.py                               (Test script)
+├── 📁 venv/                                     (Virtual environment)
+│
+├── 📁 student-service/                          (Student Microservice)
+│   ├── 📄 models.py                             (Student data models)
+│   ├── 📄 data_service.py                        (Mock data operations)
+│   ├── 📄 service.py                             (Business logic)
+│   ├── 📄 main.py                                (FastAPI application)
+│   └── 📁 __pycache__/                           (Python cache)
+│
+├── 📁 course-service/                           (Course Microservice - Activity 1)
+│   ├── 📄 models.py                             (Course data models)
+│   ├── 📄 data_service.py                        (Mock data operations)
+│   ├── 📄 service.py                             (Business logic)
+│   ├── 📄 main.py                                (FastAPI application)
+│   └── 📁 __pycache__/                           (Python cache)
+│
+└── 📁 gateway/                                   (API Gateway)
+    ├── 📄 main.py                                (Gateway with auth, logging, error handling)
+    ├── 📄 auth.py                                 (Authentication functions)
+    ├── 📄 gateway.log                             (Log file - Activity 3)
+    └── 📁 __pycache__/                            (Python cache)
